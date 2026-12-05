@@ -1,5 +1,5 @@
 # Derived Shadowrocket RULE-SET: google@cn minus Gemini/Gemini.yaml; domain predicates only.
-# Google CN commit: f5d01f06337525aa528b68d1ce37f673c3d1c84e; input SHA-256: f5d241259d3f0fa02b756f31b0095244c5873861223540f21bb21f2582e764ec
+# Google CN commit: 7b9e1a337e03bd83af470c044c72521ff0be6076; input SHA-256: 88f23c5042829050ddd1eec69c337957f19aa09231fb4b95b9b79a9731ca6a89
 # Fully covered predicates removed: 4; unsupported predicates omitted: 2.
 # See manifest.json for details. Arbitrary regexes are not approximated by wildcard rules.
 DOMAIN,2mdn-cn.net
