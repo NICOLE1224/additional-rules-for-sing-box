@@ -3,8 +3,8 @@
     "repository": "https://github.com/MetaCubeX/meta-rules-dat",
     "ref": "sing",
     "path": "geo/geosite/google@cn.json",
-    "commit": "0ad001a7314577357ec5e3940dc9d228bb70e6c8",
-    "sha256": "230e36c6fc1742808fa3a5e6d7e820e2d3fdaf34730a986724aa86478271c495"
+    "commit": "1e88febd5c6f3f472ade3d6d0e4b5002e1113261",
+    "sha256": "3e25db34a040bbd29efef4095208d765e1cc0bcf46fb0dbbf62122999f756c12"
   },
   "derivation": {
     "operation": "google@cn AND NOT Gemini",
